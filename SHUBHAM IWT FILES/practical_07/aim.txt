@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 7: HTML5 Form Validation
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+DESCRIPTION
+HTML5 form validation checks user input in the browser before submission. Attributes such as required, pattern, minlength, maxlength, min and max help enforce basic input rules.
+
+CONCEPT USED
+required, type=email, pattern, minlength, maxlength, min, max, step and browser-native validation.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html. Submit the form empty to see required-field messages. Try an invalid email, mobile number, age or percentage, then enter valid sample values. The form is a demonstration and does not send data to a server.
+
+OUTPUT
+Displays a validated registration form. Invalid values trigger browser validation messages before submission.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

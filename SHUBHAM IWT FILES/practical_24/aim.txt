@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 24: Responsive Website Mini Project
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+DESCRIPTION
+A mini project combines semantic HTML, custom CSS, a responsive Bootstrap layout, accessible navigation, performance checks and static deployment into one complete website.
+
+CONCEPT USED
+HTML5, external CSS3, Bootstrap grid/components, responsive design, accessibility, testing, optimization and GitHub Pages deployment.
+
+TOOLS
+Web browser; Visual Studio Code; internet connection for Bootstrap CDN; GitHub account for deployment.
+
+HOW TO USE / PROCEDURE
+Open index.html with an internet connection. Explore all sections and test the layout at mobile, tablet and desktop sizes. Run HTML/CSS validation, check links and keyboard navigation, optimize images, then deploy the folder using GitHub Pages.
+
+OUTPUT
+Displays a complete responsive college technology showcase mini-project with navigation, feature cards, project details and contact section.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 22: Deploy Static Website using GitHub Pages
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+DESCRIPTION
+GitHub Pages hosts static HTML, CSS and JavaScript files from a GitHub repository. A repository must contain an entry page such as index.html and Pages must be enabled in repository settings.
+
+CONCEPT USED
+GitHub repository, static hosting, index.html, Git commits, repository settings and GitHub Pages deployment.
+
+TOOLS
+GitHub account; web browser; website files; optional Git command-line tool.
+
+HOW TO USE / PROCEDURE
+Create a GitHub repository and upload index.html and style.css. Open Settings → Pages, select the deployment branch and root folder, save, wait for deployment, then visit the published URL. This local practical page is an instruction guide and does not deploy itself.
+
+OUTPUT
+Displays a deployment checklist and the steps needed to publish a static site through GitHub Pages.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

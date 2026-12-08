@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 17: CSS Transforms, Transitions and Animations
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+DESCRIPTION
+Transforms change an element's visual position, size or rotation. Transitions animate property changes over time; keyframes define multi-step animations.
+
+CONCEPT USED
+transform, translate, scale, rotate, transition, @keyframes, animation and hover effects.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html. Hover over the cards and buttons to see transitions and transforms. Observe the animated highlight element.
+
+OUTPUT
+Displays cards and controls with hover transitions, transforms and a keyframe animation.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

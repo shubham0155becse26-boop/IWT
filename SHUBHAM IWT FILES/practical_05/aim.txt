@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 5: College Event Webpage with Multimedia
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+DESCRIPTION
+HTML5 supports multimedia through img, audio and video elements. Alternative text helps users who cannot view images; controls provide playback interaction.
+
+CONCEPT USED
+img, alt, audio, source, video, controls, responsive media sizing.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor; internet connection for remote sample images and media files.
+
+HOW TO USE / PROCEDURE
+Open index.html in a browser. View the event gallery and use the audio/video controls. Replace the sample media URLs or add local files named event-audio.mp3 and event-video.mp4 when available.
+
+OUTPUT
+Displays an annual college fest page with event details, a photo gallery and audio/video player areas. Media playback depends on the availability of the linked media files.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

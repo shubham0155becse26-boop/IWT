@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 4: Course Information using Lists and Tables
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+DESCRIPTION
+Unordered lists present groups of items, ordered lists show sequences, nested lists represent hierarchy and tables organize related data into rows and columns.
+
+CONCEPT USED
+ul, ol, nested lists, table, tr, th, td, anchor links and section navigation.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html. Navigate to course, admission, fee and contact sections. Review the nested specialization list and course fee table.
+
+OUTPUT
+Displays available courses, nested specializations, admission steps, a course-fee table and useful links.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

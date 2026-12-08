@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 23: Maintenance of Deployed Website
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+DESCRIPTION
+Website maintenance keeps published content accurate and working. Regular link checks, validation, accessibility reviews and responsive testing help prevent defects.
+
+CONCEPT USED
+Content updates, href checking, HTML/CSS validation, accessibility checks, responsive testing and redeployment.
+
+TOOLS
+Web browser; GitHub repository access; Visual Studio Code; W3C validators; browser Developer Tools.
+
+HOW TO USE / PROCEDURE
+Open the sample maintenance page. Follow the checklist against your deployed website: update content, test links, validate markup and CSS, check keyboard access and test mobile/tablet/desktop widths. Commit and push verified changes.
+
+OUTPUT
+Displays a maintenance checklist and a sample responsive page to use while reviewing a deployed website.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

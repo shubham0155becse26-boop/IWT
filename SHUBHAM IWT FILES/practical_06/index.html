@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Shubham Yadav">
+  <title>Student Registration Portal</title>
+  
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">INTRODUCTION TO WEB TECHNOLOGIES · PRACTICAL</p>
+      <h1>Student Registration Portal</h1>
+      <p class="subtitle">HTML5 form controls and input validation</p>
+      <p class="student">Shubham Yadav <span>·</span> Roll No. 2610990155</p>
+    </div>
+  </header>
+  <main id="main" class="wrap"><section class="panel form-panel"><h2>Student Registration Form</h2>
+          <form action="#" method="get">
+            <fieldset><legend>Personal Information</legend>
+            <label for="name">Full Name</label><input id="name" name="name" type="text" placeholder="Enter your full name" required>
+            <label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+            <label for="phone">Mobile Number</label><input id="phone" name="phone" type="tel" placeholder="Enter mobile number">
+            <label for="password">Create Password</label><input id="password" name="password" type="password" minlength="8" maxlength="20" required>
+            <label for="dob">Date of Birth</label><input id="dob" name="dob" type="date">
+            
+            <span class="field-label">Gender</span><div class="inline-options"><label><input type="radio" name="gender" value="Male" required> Male</label><label><input type="radio" name="gender" value="Female"> Female</label><label><input type="radio" name="gender" value="Other"> Other</label></div>
+            </fieldset>
+            <fieldset><legend>Academic Information</legend>
+            <label for="course">Select Course</label><select id="course" name="course" required><option value="">-- Select Course --</option><option>CSE</option><option>Information Technology</option><option>Electronics Engineering</option><option>Mechanical Engineering</option></select>
+            <label for="year">Select Year</label><select id="year" name="year"><option>First Year</option><option>Second Year</option><option>Third Year</option><option>Fourth Year</option></select>
+            <span class="field-label">Hobbies</span><div class="inline-options"><label><input type="checkbox" name="hobbies" value="Reading"> Reading</label><label><input type="checkbox" name="hobbies" value="Sports"> Sports</label><label><input type="checkbox" name="hobbies" value="Music"> Music</label><label><input type="checkbox" name="hobbies" value="Coding"> Coding</label></div>
+            </fieldset>
+            <fieldset><legend>Additional Information</legend><label for="address">Permanent Address</label><textarea id="address" name="address" rows="3" minlength="10" maxlength="200" placeholder="Enter your address"></textarea><label for="about">About Yourself</label><textarea id="about" name="about" rows="3" placeholder="Write something about yourself"></textarea></fieldset>
+            <button type="submit">Register</button> <button class="secondary" type="reset">Reset Form</button>
+          </form><p class="note">Front-end demonstration only. No information is stored or sent to a server.</p></section></main>
+  <footer class="site-footer">
+    <p>Practical File · Shubham Yadav · Roll No. 2610990155</p>
+  </footer>
+</body>
+</html>

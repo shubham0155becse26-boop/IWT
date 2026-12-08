@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 8: Online College Course Webpage and SEO
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+DESCRIPTION
+Metadata describes a webpage to browsers and search engines. A meaningful title, description, viewport declaration, favicon and semantic content improve usability and discoverability.
+
+CONCEPT USED
+meta charset, viewport, description, keywords, author, title, favicon, semantic HTML and heading hierarchy.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor; optional HTML validator.
+
+HOW TO USE / PROCEDURE
+Open index.html. Inspect the page title in the browser tab and the metadata in Developer Tools under Elements. Replace the sample favicon URL with an institution-approved icon if required.
+
+OUTPUT
+Displays an online course portal and includes SEO-related metadata, a page title and favicon reference.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

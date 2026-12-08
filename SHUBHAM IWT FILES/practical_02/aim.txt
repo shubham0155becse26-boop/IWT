@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 2: Personal Profile using HTML5
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+DESCRIPTION
+An HTML5 document uses a doctype, html, head and body elements. Headings and paragraphs organize content; formatting elements emphasize text; comments document code; anchor elements create hyperlinks.
+
+CONCEPT USED
+HTML5 document structure, headings, paragraphs, strong/emphasis, underline, comments and hyperlinks.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html in a browser. Review the profile sections and use the Google and W3Schools hyperlinks. Edit the profile text in index.html if required.
+
+OUTPUT
+Displays a personal profile with introduction, education, hobbies, skills and useful external links.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

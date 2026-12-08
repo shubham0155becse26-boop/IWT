@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 6: Student Registration Form
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+DESCRIPTION
+HTML forms collect user input. Different input types suit different data; labels identify controls; select and option provide dropdown choices; textarea accepts longer text.
+
+CONCEPT USED
+form, label, input text/password/email/tel/date, radio, checkbox, select, option, textarea, submit and reset buttons.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html. Enter sample student information, select a course and year, choose gender and hobbies, and test the Register and Reset buttons. The sample form is front-end only and does not store or submit data to a server.
+
+OUTPUT
+Displays a student registration form with personal, academic and additional-information fields.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

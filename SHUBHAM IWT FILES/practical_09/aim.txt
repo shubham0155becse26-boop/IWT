@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 9: College Student Portal UI/UX
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+DESCRIPTION
+A portal brings common student tasks into one interface. Consistent navigation, clear labels, readable spacing, feedback messages and predictable controls improve user experience.
+
+CONCEPT USED
+Navigation design, information hierarchy, cards, forms, buttons, feedback messages and consistent UI styling.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html. Use the portal navigation, review dashboard cards and submit the feedback form to see the browser's built-in form interaction. The demo does not connect to a college database.
+
+OUTPUT
+Displays a student dashboard with quick links, notices, course summary and a feedback form.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

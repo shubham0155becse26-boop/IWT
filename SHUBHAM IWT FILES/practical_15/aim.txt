@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 15: Responsive News Portal with Media Queries
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+DESCRIPTION
+Responsive design adapts content to different viewport sizes. Relative units and media queries help change layout, spacing and typography at defined breakpoints.
+
+CONCEPT USED
+viewport meta tag, %, rem, vw, max-width, media queries and responsive grid layout.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor; browser Device Toolbar.
+
+HOW TO USE / PROCEDURE
+Open index.html. Resize the window or select mobile, tablet and desktop presets in Developer Tools to observe breakpoint changes.
+
+OUTPUT
+Displays a news portal layout that changes from multi-column desktop layout to tablet and mobile layouts.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

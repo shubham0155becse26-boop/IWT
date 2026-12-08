@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 1: Client–Server Architecture and HTTP Requests/Responses
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+DESCRIPTION
+Client–Server Architecture describes communication between a client (browser) and a server. The client sends an HTTP request and the server returns an HTTP response. Common methods include GET and POST; common status codes include 200, 404 and 500.
+
+CONCEPT USED
+Client, server, HTTP, request/response cycle, HTTP methods, status codes, browser Network panel.
+
+TOOLS
+Google Chrome or another modern browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html in a browser. Read the client-to-server flow shown on the page. Press F12, open Network, reload the page and inspect the requests. This local demonstration illustrates the concepts; the browser Network panel shows the actual resource requests.
+
+OUTPUT
+Displays a client/server request-response flow, HTTP method examples and status-code reference. The browser Network panel can be used to inspect actual requests.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 20: Debugging and Validation of College Website
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+DESCRIPTION
+Browser Developer Tools help inspect page structure, computed styles, console messages and network resources. HTML and CSS validators identify markup and stylesheet issues.
+
+CONCEPT USED
+Elements panel, Styles/Computed panel, Console, Network panel, valid HTML5, CSS debugging and correct anchor targets.
+
+TOOLS
+Google Chrome or another browser with Developer Tools; Visual Studio Code; W3C HTML and CSS validators.
+
+HOW TO USE / PROCEDURE
+Open index.html. Test each navigation link. Press F12 and inspect Elements, Console and Network. Compare the corrected layout with style.css, then optionally validate the files using the W3C validators.
+
+OUTPUT
+Displays a corrected college webpage with aligned sections and working internal navigation. The practical demonstrates a workflow for inspecting and fixing common errors.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

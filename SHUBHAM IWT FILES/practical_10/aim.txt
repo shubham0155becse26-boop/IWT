@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 10: Accessible College Student Portal
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+DESCRIPTION
+Accessible webpages can be used by people with different abilities and input methods. Semantic structure, labels, alt text, visible keyboard focus, skip links and sufficient contrast support accessibility.
+
+CONCEPT USED
+Semantic landmarks, skip link, alt text, associated labels, focus-visible styles, keyboard navigation and accessible names.
+
+TOOLS
+Web browser; keyboard; Visual Studio Code or any text editor; optional accessibility checker.
+
+HOW TO USE / PROCEDURE
+Open index.html. Use Tab and Shift+Tab to navigate without a mouse. Activate the Skip to main content link, complete the labelled form and inspect image alternative text.
+
+OUTPUT
+Displays an accessible student portal with keyboard-friendly navigation, semantic landmarks and clearly labelled controls.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

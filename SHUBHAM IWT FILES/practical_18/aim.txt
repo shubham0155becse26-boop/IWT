@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 18: Bootstrap Grid System and Utility Classes
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Develop a web page layout using Bootstrap Grid System and Utility Classes.
+
+DESCRIPTION
+Bootstrap provides a responsive grid based on containers, rows and columns. Utility classes provide ready-made spacing, display, alignment, color and typography styles.
+
+CONCEPT USED
+Bootstrap CDN, container, row, col, responsive breakpoints, spacing and display utility classes.
+
+TOOLS
+Web browser; internet connection; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html with an internet connection so the Bootstrap stylesheet can load. Resize the page to see responsive columns. Inspect Bootstrap utility classes in the markup.
+
+OUTPUT
+Displays a responsive Bootstrap grid layout with utility-styled cards and sections.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

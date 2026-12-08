@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 21: Cross-browser Testing and Performance Optimization
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+DESCRIPTION
+Cross-browser testing checks consistent behavior across browsers and viewport sizes. Performance can be improved through appropriately sized images, efficient CSS, lazy loading and optimized media.
+
+CONCEPT USED
+Responsive testing, browser compatibility, image alt text, loading=lazy, image dimensions, CSS optimization and Network performance inspection.
+
+TOOLS
+Chrome, Firefox or Edge; Developer Tools; Visual Studio Code; image optimization tool.
+
+HOW TO USE / PROCEDURE
+Open index.html in at least two browsers if available. Resize the viewport, inspect the Network panel and compare resource loading. Replace sample images with optimized local assets when preparing a real deployment.
+
+OUTPUT
+Displays a responsive event page with lazy-loaded image examples and guidance for checking compatibility and resource loading.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 3: Department Webpage with Semantic HTML
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside> and <footer>.
+
+DESCRIPTION
+Semantic HTML elements describe the purpose of page regions. They improve document structure, readability, accessibility and maintainability.
+
+CONCEPT USED
+header, nav, main, section, article, aside, footer, internal navigation links.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html. Use the navigation links to move to the Home, About, Courses, Faculty and Contact sections. Inspect the semantic elements using browser Developer Tools.
+
+OUTPUT
+Displays a structured Computer Science and Engineering department webpage with navigation, course information, announcements and contact details.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

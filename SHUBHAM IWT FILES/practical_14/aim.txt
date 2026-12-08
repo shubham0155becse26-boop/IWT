@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 14: Responsive Food Menu using Flexbox
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+DESCRIPTION
+Flexbox is a one-dimensional layout system. It aligns items along main and cross axes and supports gaps, wrapping and flexible sizing.
+
+CONCEPT USED
+display:flex, flex-direction, justify-content, align-items, flex-wrap, gap and flex sizing.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor; browser responsive/device toolbar.
+
+HOW TO USE / PROCEDURE
+Open index.html. Resize the browser window or use the Device Toolbar to observe how menu cards wrap and resize on smaller screens.
+
+OUTPUT
+Displays a responsive food menu with flexible cards that adapt to available screen width.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

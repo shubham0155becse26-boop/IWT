@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 19: Bootstrap Student Portal
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+DESCRIPTION
+Bootstrap components and grid utilities help build consistent responsive interfaces. A navbar provides site navigation, cards group information and form controls collect input.
+
+CONCEPT USED
+Bootstrap navbar, responsive grid, cards, buttons, forms, spacing utilities and responsive breakpoints.
+
+TOOLS
+Web browser; internet connection; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html with an internet connection. Test the responsive navigation toggle on a narrow screen and try the student enquiry form.
+
+OUTPUT
+Displays a responsive student portal built with Bootstrap navigation, cards, grid and form components.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.

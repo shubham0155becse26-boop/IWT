@@ -1,0 +1,30 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+PRACTICAL NO. 12: Student Profile with CSS Selectors
+
+Name : Shubham Yadav
+Roll No : 2610990155
+
+AIM
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+DESCRIPTION
+CSS selectors target HTML elements. Specificity determines which matching rule wins, while inherited properties pass from parent elements to descendants.
+
+CONCEPT USED
+Element, class, ID, attribute, grouped/combined selectors, specificity and inheritance.
+
+TOOLS
+Web browser; Visual Studio Code or any text editor.
+
+HOW TO USE / PROCEDURE
+Open index.html and inspect the student profile. Open style.css to identify each selector type and compare the styles applied to the profile elements.
+
+OUTPUT
+Displays a student profile card styled using multiple selector types and demonstrates CSS cascade concepts.
+
+FILES INCLUDED
+1. index.html - HTML5 structure and practical demonstration.
+2. style.css - External stylesheet linked from index.html.
+
+NOTE
+Open index.html in a modern web browser. Keep index.html and style.css in the same folder. Some practicals use Bootstrap CDN or sample online media and therefore may require an internet connection. Forms are front-end demonstrations unless a server-side backend is separately configured.
